@@ -575,6 +575,59 @@
       font-size: 13px;
       font-weight: 600;
     }
+
+    /* Regional guide cards */
+    .area-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .area-grid { grid-template-columns: 1fr; }
+    }
+
+    .area-card {
+      display: block;
+      text-decoration: none;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      background: var(--bg);
+    }
+
+    .area-card:active { opacity: 0.8; }
+
+    .area-kicker {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--line9-bg);
+      color: var(--line9);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .area-card h3 {
+      margin-top: 8px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .area-card p {
+      margin-top: 4px;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+    }
+
+    .area-more {
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+    }
   </style>
 </head>
 <body>
@@ -715,6 +768,37 @@
         </div>
       </section>
     </div>
+
+    <section aria-labelledby="areas-title" id="areas">
+      <h2 id="areas-title">인근 지역별 오시는 길 &amp; 안내</h2>
+      <p class="hero-desc" style="margin-top:0">잠실·석촌·강남·강동 방면에서 오시는 길과 지역별 안내를 따로 정리했습니다. 가까운 지역 페이지를 눌러 확인해 보세요.</p>
+      <div class="area-grid" style="margin-top:12px">
+        <a class="area-card" href="/jamsil.html">
+          <span class="area-kicker">2호선 잠실새내 · 8호선 잠실 → 석촌 환승</span>
+          <h3>잠실·잠실새내</h3>
+          <p>잠실 핸드폰성지 · 잠실새내 휴대폰성지 — 2호선·8호선에서 9호선 환승, 매장 앞 무료 주차, 가족 결합·자급제 비교</p>
+          <div class="area-more">안내 보기 →</div>
+        </a>
+        <a class="area-card" href="/seokchon-songpa.html">
+          <span class="area-kicker">9호선 석촌고분 · 석촌 · 송파나루 직통</span>
+          <h3>석촌·송파</h3>
+          <p>석촌동 휴대폰성지 · 송파구 핸드폰성지 — 8호선 송파·가락·문정권은 석촌역 환승, 키즈폰·효도폰·데이터 이전</p>
+          <div class="area-more">안내 보기 →</div>
+        </a>
+        <a class="area-card" href="/gangnam.html">
+          <span class="area-kicker">9호선 급행 선정릉 · 봉은사 · 종합운동장</span>
+          <h3>강남(대치·삼성·수서)</h3>
+          <p>강남 휴대폰성지 · 대치동·삼성동·봉은사·일원동·수서동 — 9호선 직통, 매장 앞 무료 주차, 고가 요금제 vs 자급제·알뜰폰 비교</p>
+          <div class="area-more">안내 보기 →</div>
+        </a>
+        <a class="area-card" href="/gangdong-wirye.html">
+          <span class="area-kicker">9호선 올림픽공원 · 둔촌오륜 · 중앙보훈병원 직통</span>
+          <h3>강동·위례·하남</h3>
+          <p>강동구 휴대폰성지 · 위례·하남 핸드폰성지 — 9호선 직통, 자차 매장 앞 무료 주차, 가족 다회선·인터넷 결합·렌탈 상담</p>
+          <div class="area-more">안내 보기 →</div>
+        </a>
+      </div>
+    </section>
 
     <section aria-labelledby="faq-title">
       <h2 id="faq-title">자주 묻는 질문 (FAQ)</h2>
